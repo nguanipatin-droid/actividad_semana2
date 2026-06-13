@@ -1,9 +1,10 @@
-# Programa basico POO
+# Programa básico POO
 
 class Estudiante:
-    nombre = ""
-    edad = 0
-    carrera = ""
+    def __init__(self, nombre, edad, carrera):
+        self.nombre = nombre
+        self.edad = edad
+        self.carrera = carrera
 
     def mostrar_datos(self):
         print("Nombre:", self.nombre)
@@ -15,16 +16,10 @@ class Estudiante:
 
 
 # Objeto 1
-estudiante1 = Estudiante()
-estudiante1.nombre = "Nahomy"
-estudiante1.edad = 19
-estudiante1.carrera = "Ingeniería"
+estudiante1 = Estudiante("Nahomy", 19, "Ingeniería")
 
 # Objeto 2
-estudiante2 = Estudiante()
-estudiante2.nombre = "María"
-estudiante2.edad = 22
-estudiante2.carrera = "Administración"
+estudiante2 = Estudiante("María", 22, "Administración")
 
 
 # Mostrar resultados
